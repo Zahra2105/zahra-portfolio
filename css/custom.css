@@ -1,0 +1,83 @@
+/* --------------------
+   Font
+-------------------- */
+body {
+  font-family: Calibri, 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #042940; /* رنگ متن اصلی */
+}
+
+/* --------------------
+   Colors Palette
+   #042940  (Dark Blue)
+   #005C53  (Teal)
+   #9FC131  (Green)
+   #DBF227  (Bright Yellow)
+   #D6D58E  (Beige)
+-------------------- */
+
+/* Accent links */
+a, .text-primary {
+  color: #005C53 !important;
+}
+a:hover {
+  color: #9FC131 !important;
+}
+
+/* Cards */
+.card {
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.06);
+  border: none;
+  background-color: #ffffff;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.1);
+}
+.card .card-title {
+  font-weight: 600;
+  font-size: 1.05rem;
+  text-transform: none;
+  color: #042940;
+}
+.card .card-text {
+  font-size: .94rem;
+  line-height: 1.55;
+}
+.card h2, .card h3 {
+  font-size: 1rem;
+  margin-top: .6rem;
+  color: #005C53;
+}
+
+/* Section titles */
+h1, h2, h3 {
+  color: #042940;
+}
+
+/* Buttons */
+.btn, button {
+  background-color: #9FC131;
+  color: #042940;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+}
+.btn:hover, button:hover {
+  background-color: #DBF227;
+  color: #005C53;
+}
+
+/* List icons */
+ul li::marker {
+  color: #9FC131;
+}
+
+/* Grid layout */
+.section.portfolio .container .row {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 22px;
+}
